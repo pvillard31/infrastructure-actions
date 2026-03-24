@@ -81,7 +81,7 @@ jobs:
         if: false
       - uses: dorny/test-reporter@df6247429542221bc30d46a036ee47af1102c451  # v2.7.0
         if: false
-      - uses: editorconfig-checker/action-editorconfig-checker@4b6cd6190d435e7e084fb35e36a096e98506f7b9  # v2.1.0
+      - uses: editorconfig-checker/action-editorconfig-checker@840e866d93b8e032123c23bac69dece044d4d84c  # v2.2.0
         if: false
       - uses: erisu/apache-rat-action@46fb01ce7d8f76bdcd7ab10e7af46e1ea95ca01c  # v2.0.0
         if: false
